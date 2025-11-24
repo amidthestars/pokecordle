@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>POKÉCORDLE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Momo+Trust+Display&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h1>POKÉCORDLE</h1>
+    
+    <div id="genInfo" style="display: none; margin: 10px 0; font-size: 18px;"></div>
+    
+    <div id="controls">
+        <button id="modeToggle">Mode: Unlimited</button>
+        <button id="genToggle">Generation Filter: Off</button>
+        <button id="newGameBtn">New Game</button>
+    </div>
+    
+    <div id="game">
+        <div class="autocomplete-container">
+            <input id="guessInput" placeholder="Enter Pokémon name...">
+            <div id="autocomplete"></div>
+        </div>
+        <button id="guessBtn">Guess</button>
+    </div>
+    
+    <div id="header" class="result-row header-row">
+        <div class="result-cell">Pokemon</div>
+        <div class="result-cell">Type 1</div>
+        <div class="result-cell">Type 2</div>
+        <div class="result-cell">Color</div>
+        <div class="result-cell">Evolution</div>
+        <div class="result-cell">Height</div>
+        <div class="result-cell">Weight</div>
+        <div class="result-cell">Gen</div>
+    </div>
+    <div id="results"></div>
+</div>
+
+<a href="https://ko-fi.com/s/fd604213ee" target="_blank" class="kofi-btn">☕ Link to Artist</a>
+
+<script src="pokemon-data-ultra-compact.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
